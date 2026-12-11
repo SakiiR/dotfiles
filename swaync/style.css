@@ -1,0 +1,46 @@
+/* ---------------------------------------------------------------- local theme
+ * Same look as the old dunst setup: dark teal cards, Hack Nerd Font, a coloured
+ * frame per urgency, about 85 % opaque, sliding + fading in.
+ */
+:root {
+  --noti-bg: 14, 21, 20;
+  --noti-bg-alpha: 0.85;
+  --noti-bg-hover: rgba(40, 52, 50, 0.9);
+  --noti-bg-focus: rgba(40, 52, 50, 0.6);
+  --noti-close-bg: rgba(255, 255, 255, 0.08);
+  --noti-close-bg-hover: rgba(255, 255, 255, 0.16);
+  --cc-bg: rgba(14, 21, 20, 0.85);
+  --text-color: #dde4e3;
+  --text-color-disabled: #8a9a98;
+  --noti-border-color: #3f4948;
+  --border: 2px solid var(--noti-border-color);
+  --border-radius: 8px;
+  --notification-icon-size: 56px;
+  --font-size-body: 14px;
+  --font-size-summary: 14px;
+}
+
+* { font-family: "Hack Nerd Font", monospace; }
+
+.notification-row .notification-background .notification {
+  animation: noti-in 320ms cubic-bezier(0.2, 0.9, 0.3, 1.0);
+}
+.notification-row .notification-background .notification.low {
+  background: rgba(26, 33, 32, 0.85);
+  border-color: #3f4948;
+}
+.notification-row .notification-background .notification.normal { border-color: #80d5d1; }
+.notification-row .notification-background .notification.critical {
+  background: rgba(26, 33, 32, 0.85);
+  border-color: #ffb4ab;
+}
+
+/* Square icons keep their own rounded corners (no circle crop). */
+.notification-row .notification-background .notification .notification-default-action .notification-content .image {
+  border-radius: 10px;
+}
+
+@keyframes noti-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}

@@ -1,0 +1,83 @@
+"$schema" = 'https://starship.rs/config-schema.json'
+
+# Same layout as the old oh-my-zsh catppuccin theme:
+# ➜ 09/12 12:34 SakiiR dir (branch) ✗
+#  $
+format = """
+$character$hostname$time${env_var.PROMPT_CLOCK}$username$directory$git_branch$git_state$git_status$cmd_duration
+[ \\$ ](cyan)"""
+add_newline = false
+palette = 'catppuccin_mocha'
+
+[character]
+format = '$symbol '
+success_symbol = '[➜](green)'
+error_symbol = '[➜](red)'
+vimcmd_symbol = '[➜](mauve)'          # vi normal mode
+vimcmd_visual_symbol = '[➜](yellow)'
+vimcmd_replace_symbol = '[➜](peach)'
+vimcmd_replace_one_symbol = '[➜](peach)'
+
+[hostname]
+ssh_only = true
+format = '[\[$hostname\]]($style) '
+style = 'mauve'
+
+# Date: time module. Clock: PROMPT_CLOCK, set by a precmd hook in ~/.zshrc.
+[time]
+disabled = false
+time_format = '%d/%m'
+format = '[$time]($style) '
+style = 'peach'
+
+[env_var.PROMPT_CLOCK]
+format = '[$env_value]($style) '
+style = 'mauve'
+
+[username]
+show_always = true
+format = '[$user]($style) '
+style_user = 'pink'
+style_root = 'red bold'
+# Show a nickname instead of the login: aliases = { "<login>" = "<nickname>" }
+
+[directory]
+truncation_length = 1
+truncate_to_repo = false
+fish_style_pwd_dir_length = 0
+format = '[$path]($style)[$read_only]($read_only_style) '
+style = 'blue'
+
+[git_branch]
+format = '[\($branch\)]($style) '
+style = 'teal'
+
+[git_status]
+format = '([$all_status$ahead_behind]($style) )'
+style = 'yellow'
+stashed = '≡'
+
+[cmd_duration]
+min_time = 5_000
+format = '[took $duration]($style) '
+style = 'overlay1'
+
+[palettes.catppuccin_mocha]
+rosewater = '#f5e0dc'
+flamingo = '#f2cdcd'
+pink = '#f5c2e7'
+mauve = '#cba6f7'
+red = '#f38ba8'
+maroon = '#eba0ac'
+peach = '#fab387'
+yellow = '#f9e2af'
+green = '#a6e3a1'
+teal = '#94e2d5'
+sky = '#89dceb'
+sapphire = '#74c7ec'
+blue = '#89b4fa'
+lavender = '#b4befe'
+text = '#cdd6f4'
+overlay1 = '#7f849c'
+surface0 = '#313244'
+base = '#1e1e2e'
