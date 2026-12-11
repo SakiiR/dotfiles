@@ -45,5 +45,5 @@
   to { opacity: 1; }
 }
 
-/* Popups sit bottom-right: keep them above the bottom waybar. */
-.floating-notifications { margin-bottom: 40px; }
+/* Popups sit bottom-right: above the bottom waybar, 10px off the screen edge. */
+.floating-notifications { margin-bottom: 40px; margin-right: 10px; }
