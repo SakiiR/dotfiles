@@ -24,7 +24,7 @@ Tested on **Ubuntu 26.04 LTS**.
 | `niri/config.kdl`, `niri/glitch_01.kdl` | `~/.config/niri/` | compositor config, keybinds, startup programs |
 | `waybar/` | `~/.config/waybar/` | `verbcol.jsonc` (bars), `modules.jsonc`, `mono.css`, `scripts/` |
 | `fuzzel/fuzzel.ini` | `~/.config/fuzzel/` | launcher |
-| `swaync/config.json`, `swaync/style.css` | `~/.config/swaync/` | notifications: position, timeouts, animation, forest theme (only overrides of the packaged CSS) |
+| `swaync/config.json`, `swaync/style.css` | `~/.config/swaync/` | notifications (bottom right, above the bar): timeouts, animation, forest theme (only overrides of the packaged CSS) |
 | `dunst/dunstrc` | `~/.config/dunst/` | old notification daemon, kept as a fallback |
 | `kitty/` | `~/.config/kitty/` | terminal + forest theme |
 | `config/palette.txt` | `~/.config/palette.txt` | color reference |
